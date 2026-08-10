@@ -96,23 +96,7 @@ Key areas include:
 
 > Repository link coming soon.
 
----
 
-### 📌 Loan Origination Application
-
-A project focused on building a scalable backend system for managing loan applications and related business processes.
-
-> Repository link coming soon.
-
----
-
-### 📌 Digital Legacy Manager
-
-A secure application concept designed to allow users to manage and securely transfer digital instructions and information.
-
-> Repository link coming soon.
-
----
 
 ## 🏆 Certifications
 
